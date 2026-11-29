@@ -1,0 +1,67 @@
+body {
+    background-color: #e7e7e7;
+    color: black;
+    font-size: 14px;
+    padding-bottom: 120px;
+}
+
+section {
+    padding: 45px 0 35px;
+    background-color: #e7e7e7;
+}
+
+section:nth-child(even) {
+    background-color: #b5b5b5;
+}
+
+.container {
+    width: 80%;
+    max-width: 1000px;
+}
+
+.row {
+    --bs-gutter-x: 15px;
+}
+
+h2 {
+    font-family: monospace;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+h3 {
+    font-family: monospace;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 8px 0 20px;
+}
+
+.blok {
+    background-color: white;
+    border-radius: 7px;
+    padding: 8px;
+}
+
+table {
+    margin-bottom: 0 !important;
+}
+
+a {
+    color: purple;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+p {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+ul {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
