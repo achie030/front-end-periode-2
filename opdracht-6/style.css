@@ -1,70 +1,102 @@
 body {
   display: grid;
-  grid-template-areas: "header" "navigatie"  "section" "catagorieen" "main" "footer";
+  grid-template-areas: "header" "navigatie" "section" "catagorieen"  "main" "footer";
   padding: 10px;
-  
+
 
 
 }
- header {
+
+header {
   grid-area: header;
-  background-color: lightblue ;
+  background-color: lightblue;
   padding: 20px;
   min-height: 20px;
-  
+
 }
+
 nav {
   grid-area: navigatie;
   padding: 20px;
-  background-color: red;
+  background-color: palegreen;
   min-height: 40px;
 }
 
-section { grid-area: section;
-background-color: orange;
-padding: 40px;
-min-height: 2px;
-} 
+section {
+  grid-area: section;
+  background-color: peachpuff;
+  padding: 40px;
+  min-height: 2px;
+}
 
-aside { grid-area: catagorieen;
-background-color: darksalmon;
-padding: 22px;   
-min-height: 20px;
+aside {
+  grid-area: catagorieen;
+  background-color: lightpink;
+  padding: 22px;
+  min-height: 20px;
 }
 
 main {
-  
+
   grid-area: main;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  background-color: lightgrey;
+
+  background-color: whitesmoke;
   padding: 10px;
   gap: 15px;
   border: 10px solid black;
   min-height: 5px;
   text-align: center;
 }
+
 article {
-    background-color: white;
-    border: 2px solid #bfbfbf;
-    min-height: 100px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-size: 20px;
+  background-color: white;
+  border: 2px solid #bfbfbf;
+  min-height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
 }
 
 
 footer {
-grid-area: footer;
-padding: 30px;
- background-color: green;
- gap: 10px;
+  display: flex;
+  grid-area: footer;
+  padding: 100px;
+  align-items:start;
+  justify-content: start;
+  min-height: 6px;
+  background-color: lightsteelblue;
+  gap: 10px;
 }
 
+/* Tablet: 601–900px. */
+@media (max-width: 900px) {
+  body {}
+
+  main {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobiel: t/m 600px. Deze regels staan na tabletregels en winnen dus op mobiel. */
+@media (max-width: 600px) {
+  main {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+@media (min-width: 901px) {
+  body {
+    grid-template-areas: "header header" "navigatie navigatie" "section section" "catagorieen  main" "footer footer";
+  padding: 10px;
 
 
- 
-    
- 
- 
+
+  }
+
+  main {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
